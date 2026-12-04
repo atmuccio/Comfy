@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.6] - 2026-12-04
+
+### Changed
+- Updated Interface version to 120107 for WoW 12.1.7 (Echoes of the Worldcore)
+
 ## [1.0.5] - 2026-10-14
 
 ### Changed
