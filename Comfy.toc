@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Comfy
 ## Notes: Personal quality of life tweaks - tooltips, crafting orders, minimap button, and more
 ## Author: atmuccio
